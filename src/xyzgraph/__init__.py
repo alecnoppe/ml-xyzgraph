@@ -4,8 +4,8 @@ from importlib.metadata import version
 
 __version__ = version("ml-xyzgraph")
 __citation__ = (
-    f"A. S. Goodfellow, xyzgraph: Molecular Graph Construction from Cartesian "
-    f"Coordinates, v{__version__}, 2025, https://github.com/aligfellow/xyzgraph.git."
+    f"A. S. Goodfellow, A. Noppe, ml-xyzgraph: Molecular Graph Construction from Cartesian "
+    f"Coordinates, v{__version__}, 2026, https://github.com/aligfellow/xyzgraph.git."
 )
 
 # Data access
