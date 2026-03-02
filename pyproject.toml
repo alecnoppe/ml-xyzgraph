@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ml-xyzgraph"
-version = "1.6.2"
+version = "0.0.1"
 description = "Molecular Graph Construction from Cartesian Coordinates."
 authors = [{name = "Dr Alister Goodfellow"}, {name = "Alec Noppe"}]
 readme = "README.md"
