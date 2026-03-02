@@ -262,6 +262,8 @@ class GraphBuilder:
             self.graph = self._build_cheminf()
         elif self.method == "xtb":
             self.graph = self._build_xtb()
+        elif self.method == "distance-based":
+            self.graph = self._build_db_graph()
         else:
             raise ValueError(f"Unknown method: {self.method}")
 
@@ -385,6 +387,11 @@ class GraphBuilder:
             multiplicity=self.multiplicity,
             clean_up=self.clean_up,
         )
+        
+    def _build_db_graph(self) -> nx.Graph:
+        """Build graph using distance-based method (optimized for QM9) - delegates to standalone module."""
+        from .graph_builders_distance_based import build_distance_based_graph
+        return build_distance_based_graph(xyz_file=self.atoms)
 
 
 def build_graph(

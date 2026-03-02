@@ -153,7 +153,7 @@ def main():
     common = p.add_argument_group("Common Options")
     common.add_argument(
         "--method",
-        choices=["cheminf", "xtb"],
+        choices=["cheminf", "xtb", "distance-based"],
         default=DEFAULT_PARAMS["method"],
         help=f"Graph construction method (default: {DEFAULT_PARAMS['method']})",
     )
