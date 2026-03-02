@@ -3,10 +3,10 @@ requires = ["setuptools>=42", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "xyzgraph"
+name = "ml-xyzgraph"
 version = "1.6.2"
 description = "Molecular Graph Construction from Cartesian Coordinates."
-authors = [{name = "Dr Alister Goodfellow"}]
+authors = [{name = "Dr Alister Goodfellow"}, {name = "Alec Noppe"}]
 readme = "README.md"
 requires-python = ">=3.8"
 dependencies = [
@@ -21,7 +21,7 @@ classifiers = [
 ]
 
 [project.urls]
-homepage = "https://github.com/aligfellow/xyzgraph"
+homepage = "https://github.com/alecnoppe/ml-xyzgraph"
 
 [project.scripts]
 xyzgraph = "xyzgraph.cli:main"
